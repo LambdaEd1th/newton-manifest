@@ -1,6 +1,6 @@
 [package]
 name = "newton-manifest"
-version = "0.1.1"
+version = "0.2.0"
 edition = "2024"
 authors = ["ed1th"]
 categories = ["encoding", "parser-implementations"]
@@ -13,11 +13,11 @@ description = "Reader and writer for PopCap/PvZ2 NEWTON resource manifests"
 [dependencies]
 byteorder = "1.5.1"
 serde = { version = "1.0.230", features = ["derive"] }
-thiserror = "2.0.27"
+thiserror = "2.0.32"
 
 [dev-dependencies]
 proptest = "1.12.0"
-serde_json = { version = "1.0.157", features = ["float_roundtrip"] }
+serde_json = { version = "1.0.158", features = ["float_roundtrip"] }
 
 [package.metadata.docs.rs]
 all-features = true
